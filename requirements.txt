@@ -1,0 +1,9 @@
+requests
+pandas
+polars
+duckdb
+numpy
+matplotlib
+scikit-learn
+scipy
+torch
